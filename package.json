@@ -1,6 +1,6 @@
 {
   "name": "light-md",
-  "version": "1.2.149",
+  "version": "1.2.150",
   "description": "A simple WhatsApp Multi-Device bot.",
   "main": "index.js",
   "type": "commonjs",
